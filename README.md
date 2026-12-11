@@ -4,8 +4,6 @@ Code for:
 
 > Tiruneh R., Kilgore J. A., Adam G. C. *Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales.*
 
-Reduced versions of the mouse CA3 spiking network of Kopsick et al. (2024) are built at scale factors s = 10^-4, 10^-3 and 10^-2 (198, 904 and 3,750 neurons; pyramidal, basket and MFA ORDEN cells). The network downscaling and Bayesian optimization procedure of Kilgore et al. (2026) is extended with a firing-rate term and a memory term, so that the selected networks reproduce resting activity and store and complete patterns from partial cues. Simulations use CARLsim 6.
-
 Author: Ribka Tiruneh (ribka.tiruneh@gwu.edu)
 
 ## Repository layout
