@@ -55,7 +55,7 @@ run_paper_figures({fullfile(D,'s0001'), fullfile(D,'s001'), fullfile(D,'s01')}, 
 
 ## Data
 
-The search databases, the simulation outputs of the three reduced networks and of the large-scale model, and the CARLsim build used for the simulations are archived at Zenodo (DOI: to be added). The archived outputs can be used directly to draw the figures and to check every reported value without rerunning the simulations.
+The search databases, the simulation outputs of the three reduced networks and of the large-scale model, and the CARLsim build used for the simulations are archived at Zenodo (DOI: 10.5281/zenodo.25097716). The archived outputs can be used directly to draw the figures and to check every reported value without rerunning the simulations.
 
 ## License and credits
 
