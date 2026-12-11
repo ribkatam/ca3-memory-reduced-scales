@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.19)
+project(ca3 CXX)
+set(CARLSIM_ROOT "$ENV{HOME}/CARLsim6" CACHE PATH "CARLsim 6 (CA3 version, JK_CA3_SNN) used for the paper")
+add_executable(ca3_main src/ca3_main_fixed.cpp)
+target_compile_definitions(ca3_main PRIVATE JK_CA3_SNN)
+target_include_directories(ca3_main SYSTEM PRIVATE ${CARLSIM_ROOT}/include)
+target_link_libraries(ca3_main PRIVATE ${CARLSIM_ROOT}/lib/libcarlsim.so ${CARLSIM_ROOT}/lib/libcarlsim-stopwatch.so)
+set_target_properties(ca3_main PROPERTIES BUILD_RPATH ${CARLSIM_ROOT}/lib)

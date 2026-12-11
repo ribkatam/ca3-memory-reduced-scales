@@ -1,0 +1,19 @@
+# simulation outputs: archived at Zenodo, not in git
+results/
+study_dbs/
+paper_outputs_*/
+paper_outputs_*.tar.gz
+*.dat
+*.pkl
+build/
+# figure outputs
+figures/**/figure*_outputs/
+out/
+*.png
+*.pdf
+*.svg
+# editor and OS files
+*.bak*
+__pycache__/
+.DS_Store
+Thumbs.db
